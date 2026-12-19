@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>赛博修真 · 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #05070d;
+      --card: #0e1422;
+      --border: rgba(0, 240, 255, 0.18);
+      --qi: #00f0ff;
+      --gold: #ffb703;
+      --fg: #f0f6ff;
+      --muted: #8e9bb5;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: 2px;
+      color: var(--qi);
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+    }
+    .lang-btn {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--qi);
+      color: #05070d;
+      font-weight: 600;
+      border-color: var(--qi);
+    }
+    section.card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      color: var(--gold);
+    }
+    p, li {
+      font-size: 14px;
+      color: var(--fg);
+      margin: 6px 0;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 0;
+    }
+    .muted { color: var(--muted); }
+    a { color: var(--qi); text-decoration: none; }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>赛博修真 · Privacy Policy</h1>
+        <div class="meta">Bundle ID: com.saiboxiuzhen.app · 生效日期 / Effective Date: 2026-12-19</div>
+      </div>
+      <div class="lang-switch">
+        <button id="btn-zh" class="lang-btn active" onclick="setLang('zh')">简体中文</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- Chinese Version -->
+    <main id="content-zh">
+      <section class="card">
+        <h2>一、核心隐私承诺（纯离线单机）</h2>
+        <p>「赛博修真」（包含 iPhone 端与 Apple Watch 伴生端）是一款<strong>纯离线单机应用</strong>。我们高度重视您的个人隐私与数据安全：</p>
+        <ul>
+          <li>本应用<strong>无需注册账号</strong>，不设任何远程业务服务器，不发起联网数据上传。</li>
+          <li>本应用<strong>不收集、不存储、不出售、不向任何第三方共享</strong>您的个人身份信息或使用记录。</li>
+          <li>本应用<strong>不接入任何第三方广告、统计分析或用户追踪 SDK</strong>。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>二、本地存储与双端同步</h2>
+        <p>您的修炼历史（小周天、大周天、境界状态、连续修炼天数与时长）仅以本地文件 / SwiftData 形式保存在您自己的 iPhone 与 Apple Watch 设备中。双端之间仅通过 Apple 系统提供的本地蓝牙/近场 <strong>WatchConnectivity</strong> 通道同步，数据不会离开您的个人设备。</p>
+      </section>
+
+      <section class="card">
+        <h2>三、Apple 健康（HealthKit）数据声明</h2>
+        <p>当您在 Apple Watch 端启动体感修炼时，应用会向您请求 Apple 健康（HealthKit）锻炼写入权限：</p>
+        <ul>
+          <li><strong>唯一用途</strong>：在手臂画圆身心锻炼期间维持 watchOS 锻炼会话后台追踪（<code>HKWorkoutSession</code>），并在修炼结束后向您本机的 Apple 健康 App 写入一条「身心锻炼（Mind &amp; Body）」记录。</li>
+          <li><strong>严格限制</strong>：依据 Apple HealthKit 规范，本应用绝不将任何 HealthKit 数据上传至服务器，绝不将其用于广告、营销、数据挖掘或向任何第三方披露。</li>
+          <li><strong>自主可控</strong>：您可以随时拒绝或前往系统「设置 → 健康 → 数据访问与设备」撤回授权；未授权时本应用仍可在手表亮屏前台正常体验基础计圈功能。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>四、动作传感器（CoreMotion）使用说明</h2>
+        <p>手表端仅在您主动点击「开始修炼」期间，于设备本地实时读取加速度计与陀螺仪数据以识别手臂柔和画圆动作并累计周天。原始传感器数据仅在内存中瞬时计算，<strong>绝不落盘保存，也绝不对外传输</strong>；暂停或结束修炼后即刻停止采集。</p>
+      </section>
+
+      <section class="card">
+        <h2>五、数据管理与删除</h2>
+        <p>由于所有修炼记录均仅保存在您的设备本地，您随时可以通过卸载本应用彻底清除应用内的全部本地修炼数据；写入 Apple 健康的锻炼记录可随时在系统「健康」App 中独立查看或删除。</p>
+      </section>
+
+      <section class="card">
+        <h2>六、联系我们</h2>
+        <p>如您对本隐私政策或应用使用有任何疑问，请通过邮件联系开发者：<a href="mailto:udheartforwhat@126.com">udheartforwhat@126.com</a>。</p>
+      </section>
+    </main>
+
+    <!-- English Version -->
+    <main id="content-en" class="hidden">
+      <section class="card">
+        <h2>1. Core Privacy Commitment (Offline-Only App)</h2>
+        <p><strong>SaiboXiuzhen (赛博修真)</strong> — including both the iPhone app and its companion Apple Watch app — is a <strong>strictly offline, local-only application</strong>:</p>
+        <ul>
+          <li>No user account is required, and the app does not operate any remote backend servers.</li>
+          <li>We do <strong>not</strong> collect, transmit, sell, or share any personal data or usage analytics.</li>
+          <li>No third-party advertising, analytics, or tracking SDKs are integrated.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>2. On-Device Storage &amp; Local Watch Sync</h2>
+        <p>Your cultivation progress (Small/Grand Cycles, realm tier, streaks, and session history) is stored exclusively on your own iPhone and Apple Watch. Syncing between your devices occurs solely through Apple's local <strong>WatchConnectivity</strong> framework and never leaves your personal devices.</p>
+      </section>
+
+      <section class="card">
+        <h2>3. Apple Health (HealthKit) Data Disclosure</h2>
+        <p>When starting a guided arm-circling session on Apple Watch, the app requests HealthKit workout authorization solely for:</p>
+        <ul>
+          <li><strong>Purpose</strong>: Maintaining reliable background motion tracking during your session via <code>HKWorkoutSession</code> and saving a genuine <em>Mind &amp; Body</em> workout record to your local Apple Health app upon completion.</li>
+          <li><strong>Strict Non-Use Guarantee</strong>: In full compliance with Apple HealthKit guidelines, HealthKit data is never transmitted off-device and is never used for advertising, marketing, profiling, or data brokering.</li>
+          <li><strong>User Control</strong>: You may decline or revoke permission at any time in Apple Settings &gt; Health &gt; Data Access &amp; Devices. If declined, core foreground cycle counting remains available while the watch screen is active.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Motion Sensors (CoreMotion)</h2>
+        <p>Device motion (accelerometer, gyroscope, and gravity orientation) is read on-device solely during active sessions to detect smooth circular arm movements. Raw sensor streams are processed in memory only, are never persisted to storage, and are never transmitted externally.</p>
+      </section>
+
+      <section class="card">
+        <h2>5. Data Deletion</h2>
+        <p>Because all app data lives exclusively on your device, uninstalling the app permanently removes all local cultivation records. Saved workouts in Apple Health can be managed or deleted directly inside the Apple Health app.</p>
+      </section>
+
+      <section class="card">
+        <h2>6. Contact</h2>
+        <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:udheartforwhat@126.com">udheartforwhat@126.com</a>.</p>
+      </section>
+    </main>
+
+    <footer>© 2026 赛博修真 (SaiboXiuzhen) · All Rights Reserved</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-zh').classList.toggle('hidden', lang !== 'zh');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
